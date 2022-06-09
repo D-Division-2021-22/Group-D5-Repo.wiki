@@ -1,13 +1,13 @@
-# Welcome to group D5-group
-## Team leader prof.Ramesh.katti
-### Members information
-|SI.no|Name|Branch|Hobbies|Contact|Photos|
-|-----|----|------|-------|-------|------|
-|1|soumya ganagi|E&C|watching movies,reading books|9483947053| <img src="https://user-images.githubusercontent.com/105410114/168560731-a0e08c0f-8b5d-4e9a-bf9d-dfa437595b7d.jpeg" width="150" height="170">|
-|2|shreyas patil|CS|cycling|7019651810|<img scr="(https://user-images.githubusercontent.com/105410114/168560818-9ee08012-857d-4f07-9cff-500f9460e55c.jpeg" width="150" height="170">|
-|3|varun vernekar|E&C|drawing,playing football|7411809304| <img src="https://user-images.githubusercontent.com/105410114/168560918-13382c3d-c1be-46d4-912a-94bcd34679fd.jpeg" width="150" height="170">|
-|4|sakshi juvekar|E&E|trecking,dancing|8296092238| <img src="(https://user-images.githubusercontent.com/105410114/168557658-f696ad08-e7b5-40a3-a081-06bc52eeec7e.jpeg" width="150" height="170"> |
+# Welcome to Team D-5 !
+## Mentor : Prof Ramesh Katti Sir
+### Members Information
 
+|Sr. No| Name | Branch |Hobbies | Contact | Photo |
+|------|------|--------|---------|---------|-------|
+|1| Sakshi Juvekar | EE | Trekking and Dancing | 8296092238 |<img src= "https://user-images.githubusercontent.com/105409882/168549806-fbb2763e-89db-4528-9ae1-6ffd7442f243.jpeg" width="150" height="170">|
+|2| Varun Vernekar | EC | Drawing and playing football | 7411809304 | <img src= "https://user-images.githubusercontent.com/105409882/168549441-258d31d0-34bd-4334-82f4-ee7b4c6cc18c.jpeg" width="150" height="170">|
+|3| Soumya Ganagi | EC | Watching movies and reading books | 9483947053 | <img src= "https://user-images.githubusercontent.com/105409882/168552838-9f380b61-9528-457e-bee8-afec2f0c047c.jpeg " width="150" height="170">|
+|4| Shreyas Patil | CS | Cycling | 7019651810 |<img src= "https://user-images.githubusercontent.com/105409882/168559180-aa8f683f-85b5-4427-9ef0-d2143ed0458d.jpeg " width="150" height="170">|
 
 
 
