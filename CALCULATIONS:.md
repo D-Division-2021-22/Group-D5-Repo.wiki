@@ -17,3 +17,5 @@
 ### Mass of the round sheet: volume x density = 207.656 g.
 ### Mass of the cylinder holder: volume x density = 15.23 g.
 ### Mass of the pipe : volume x density = 34.64 g.
+### Force on the holder 1 = mass x acceleration =  8.61 x 9.8 = 84.378 N
+### Torque on the holder 1 = force  x distance =  84.378 x 14 = 1181.29 N cm.
