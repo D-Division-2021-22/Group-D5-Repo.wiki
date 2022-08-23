@@ -1,4 +1,5 @@
 # SPRINT 1:
-|<img src ="https://user-images.githubusercontent.com/105410093/182143151-9f404e4b-cca4-4e91-964f-ac4ef4d3841e.jpeg" width = "350" height = "370">|
+|![Screenshot (13)](https://user-images.githubusercontent.com/105410503/186069112-63c069a1-ce77-48e1-af91-4cde4cab2ca4.png)|
 
-|<img src ="https://user-images.githubusercontent.com/105410093/182120713-669fa30f-4793-4292-90ec-988f496f598b.jpeg" width="350" height ="370">|
+
+|![Screenshot (12)](https://user-images.githubusercontent.com/105410503/186069320-798704c4-1dbd-42d9-b849-3bdf0b7dac6c.png)|
